@@ -1,13 +1,6 @@
-# 刘子鸣
-
-西安电子科技大学人工智能专业本科生（预计 2028 年 6 月毕业）。  
-研究兴趣：LLM Agent、多语言音频—文本检索、医学影像与强化学习。
+![刘子鸣 — 西安电子科技大学人工智能专业本科生，预计 2028 年 6 月毕业。研究兴趣：LLM Agent、多语言音频—文本检索、医学影像与强化学习。GitHub 贡献 99 次；Python、Linux、MySQL、Dify、Ollama。](assets/banner-zh.svg)
 
 [English](README.md) · **简体中文**
-
-[教育背景](#教育背景) · [科研经历](#科研经历) · [项目经历](#项目经历) · [学生工作](#学生工作) · [荣誉奖项](#荣誉奖项) · [技能](#技能) · [GitHub 数据](#github-数据)
-
----
 
 ## 教育背景
 
@@ -121,8 +114,6 @@
 ## GitHub 数据
 
 以下静态图表于 2026 年 12 月 17 日使用 [ElysiaTools GitHub 主页美化生成器](https://elysiatools.com/zh/tools/github-profile-readme-studio)（Orbital / GitHub Dark 版式）生成，不会自动更新；重新生成即可刷新。
-
-![Ziming Liu：西安电子科技大学人工智能专业本科生；GitHub 贡献 99 次；技术栈 Python、Linux、MySQL、Dify、Ollama。](assets/banner.svg)
 
 ![GitHub 概览：13 个公开仓库、5 位关注者、展示仓库共 4 个 Star、99 次贡献；语言统计为 Python 9、TypeScript 1。](assets/stats.svg)
 

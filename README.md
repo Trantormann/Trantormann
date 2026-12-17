@@ -1,13 +1,6 @@
-# Ziming Liu
-
-Artificial Intelligence undergraduate at Xidian University, expected to graduate in June 2028.  
-Research interests: LLM agents, multilingual audio–text retrieval, medical imaging, and reinforcement learning.
+![Ziming Liu — AI undergraduate at Xidian University, graduating June 2028. Research interests: LLM agents, multilingual audio–text retrieval, medical imaging, and reinforcement learning. GitHub: 99 contributions; Python, Linux, MySQL, Dify, and Ollama.](assets/banner.svg)
 
 **English** · [简体中文](README.zh-CN.md)
-
-[Education](#education) · [Research](#research) · [Projects](#projects) · [Student Work](#student-work) · [Honors and Awards](#honors-and-awards) · [Skills](#skills) · [GitHub](#github)
-
----
 
 ## Education
 
@@ -121,8 +114,6 @@ Research interests: LLM agents, multilingual audio–text retrieval, medical ima
 ## GitHub
 
 Static snapshot built with [ElysiaTools GitHub Profile README Studio](https://elysiatools.com/en/tools/github-profile-readme-studio) (Orbital / GitHub Dark) on 17 December 2026. Regenerate to update.
-
-![Ziming Liu — AI undergraduate at Xidian University; 99 GitHub contributions; Python, Linux, MySQL, Dify, and Ollama.](assets/banner.svg)
 
 ![Profile overview: 13 public repositories, 5 followers, 4 stars across shown repositories, and 99 contributions; Python 9, TypeScript 1.](assets/stats.svg)
 
