@@ -1,6 +1,6 @@
 # Ziming Liu
 
-Artificial Intelligence undergraduate at Xidian University, expected to graduate in June 2028.  
+Xidian University | Artificial Intelligence | Undergraduate.
 Research interests: LLM agents, multilingual audio–text retrieval, medical imaging, and reinforcement learning.
 
 **English** · [简体中文](README.zh-CN.md)
