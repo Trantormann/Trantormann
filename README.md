@@ -29,7 +29,7 @@ Research interests: LLM agents, multilingual audio–text retrieval, medical ima
 
 ### Auditing Residual-Obligation Settlement in Tool-Using Agents
 
-*First author · Manuscript in preparation · Target: ASE (CCF-A)*
+*First author · Manuscript in preparation*
 
 - **Problem.** Existing evaluation of tool-using agents checks only whether goal states are reached, counting transactions that were promised but not settled—for example, refunds recorded but not received, duplicate charges, or unprocessed return refunds—as successes. On 839 τ-bench trajectories, 110 of 544 reported successes are false successes (20.2%; 95% CI 9.2–32.7).
 - **Work.** Based on the frozen τ-bench task set and episode logs, independently proposed 8 obligation templates and a four-valued verdict, designed an isolation contract between auditing and evaluation, built a two-service testbed with 4 tool endpoints and 2 audit endpoints plus 139 unit tests, and organized 2 annotators to label 177 cases each (agreement κ 0.981–1.000).
@@ -37,7 +37,7 @@ Research interests: LLM agents, multilingual audio–text retrieval, medical ima
 
 ### Xidian IPIU Lab · Facial Pain Dataset Construction and RL + ViT Integration
 
-*ICCV 2027 (CCF-A) · In progress, planned submission*
+*In progress, planned submission*
 
 - **Problem.** Existing pain datasets have small sample sizes, pain tokens are difficult to select, and grading results are unstable; the group aims to build a new model on a large set of high-quality facial samples.
 - **Work.** Responsible for collecting, cleaning, and annotating a ~10k-sample UNBC-like facial pain dataset: defined annotation guidelines, labeled pain intensity on a 0–7 scale (8 levels), ran full-process quality control, and participated in designing the baseline evaluation protocol. Also contributed to early facial-segmentation model screening and surveyed pain–facial-expression disentanglement algorithms.
