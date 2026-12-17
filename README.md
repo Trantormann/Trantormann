@@ -120,9 +120,13 @@ Research interests: LLM agents, multilingual audio–text retrieval, medical ima
 
 ## GitHub
 
-Static snapshot generated with [ElysiaTools GitHub Profile README Studio](https://elysiatools.com/en/tools/github-profile-readme-studio) on 17 December 2026. Regenerate to update.
+Static snapshot built with [ElysiaTools GitHub Profile README Studio](https://elysiatools.com/en/tools/github-profile-readme-studio) (Orbital / GitHub Dark) on 17 December 2026. Regenerate to update.
 
-![Profile overview: 13 public repositories, 5 followers, 4 stars across shown repositories, and 97 contributions; Python 9, TypeScript 1.](assets/stats.svg)
+![Ziming Liu — AI undergraduate at Xidian University; 99 GitHub contributions; Python, Linux, MySQL, Dify, and Ollama.](assets/banner.svg)
+
+![Profile overview: 13 public repositories, 5 followers, 4 stars across shown repositories, and 99 contributions; Python 9, TypeScript 1.](assets/stats.svg)
+
+![Contribution calendar: 99 contributions across 19 active days between December 2025 and December 2026.](assets/contributions.svg)
 
 ![3D contribution skyline from 14 December 2025 to 17 December 2026.](assets/contributions-3d.svg)
 

@@ -29,7 +29,7 @@
 
 ### 工具型 Agent 剩余义务结算的审计
 
-*第一作者 · 撰写中 · 拟投 ASE（CCF-A）*
+*第一作者 · 撰写中*
 
 - **问题背景**：现有工具型 Agent 的任务完成评估只检查目标状态是否达成，对“承诺过但未结清”的事务（如退款已记录未到账、重复扣款、退货未退款）一律判为成功。在 τ-bench 的 839 条轨迹上测得：544 次成功中有 110 次为假成功，占 20.2%（95% CI 9.2–32.7）。
 - **工作**：基于 τ-bench 冻结任务集与 episode 日志，独立提出 8 类义务模板与四值判决，设计审计与评测的隔离契约；自建含 4 个工具端点与 2 个审计端点的双服务测试床，并配套 139 项单元测试；组织 2 名标注者各标注 177 条，一致性 κ 0.981–1.000。
@@ -37,7 +37,7 @@
 
 ### 西电 IPIU 实验室 · 人脸疼痛数据集构建与 RL+ViT 融合
 
-*ICCV 2027（CCF-A）· 在研，拟投*
+*在研，计划投稿*
 
 - **问题背景**：现有疼痛数据集样本量小、疼痛 Token 难以选取，导致分级结果不稳定；课题组希望基于大量高质量人脸样本搭建新模型。
 - **工作**：负责约 1 万样本类 UNBC 数据集的采集、清洗与标注：制定标注规范，按 0–7 共 8 级标注疼痛强度，完成全流程质检，并参与基线评测协议设计；同时参与前期人脸分割模型筛选，并行调研疼痛与面部表情解耦算法。
@@ -120,9 +120,13 @@
 
 ## GitHub 数据
 
-以下图表为 2026 年 12 月 17 日使用 [ElysiaTools GitHub 主页美化生成器](https://elysiatools.com/zh/tools/github-profile-readme-studio) 生成的静态快照，不会自动更新；重新生成即可刷新。
+以下静态图表于 2026 年 12 月 17 日使用 [ElysiaTools GitHub 主页美化生成器](https://elysiatools.com/zh/tools/github-profile-readme-studio)（Orbital / GitHub Dark 版式）生成，不会自动更新；重新生成即可刷新。
 
-![GitHub 概览：13 个公开仓库、5 位关注者、展示仓库共 4 个 Star、97 次贡献；语言统计为 Python 9、TypeScript 1。](assets/stats.svg)
+![Ziming Liu：西安电子科技大学人工智能专业本科生；GitHub 贡献 99 次；技术栈 Python、Linux、MySQL、Dify、Ollama。](assets/banner.svg)
+
+![GitHub 概览：13 个公开仓库、5 位关注者、展示仓库共 4 个 Star、99 次贡献；语言统计为 Python 9、TypeScript 1。](assets/stats.svg)
+
+![贡献日历：2025 年 12 月至 2026 年 12 月，共 99 次贡献，19 个活跃日。](assets/contributions.svg)
 
 ![2025 年 12 月 14 日至 2026 年 12 月 17 日的 3D 贡献天际线。](assets/contributions-3d.svg)
 
